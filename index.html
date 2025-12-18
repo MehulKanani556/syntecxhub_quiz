@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Quiz App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-blobs"></div>
+
+    <main class="quiz-container">
+        <div class="quiz-header">
+            <h1 class="app-title">SyntecX Quiz</h1>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="quiz-stats">
+                <span id="question-count">Question 1/5</span>
+                <span id="score-display" class="hidden">Score: 0</span>
+            </div>
+        </div>
+
+        <div id="quiz-content" class="quiz-content">
+            <h2 id="question-text" class="question-text">Loading question...</h2>
+
+            <div id="options-container" class="options-container">
+
+            </div>
+        </div>
+
+        <div id="result-screen" class="result-screen hidden">
+            <div class="score-circle">
+                <span id="final-score">0</span>
+                <span class="total-score">/ 5</span>
+            </div>
+            <h3>Quiz Completed!</h3>
+            <p id="result-message">Great job!</p>
+            <div id="review-container" class="review-container"></div>
+        </div>
+
+        <div class="quiz-footer">
+            <button id="next-btn" class="btn btn-primary" disabled>Next Question</button>
+            <button id="restart-btn" class="btn btn-secondary hidden">Restart Quiz</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
